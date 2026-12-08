@@ -59,10 +59,13 @@ section{max-width:1180px;margin:auto;padding:5rem 1.2rem}
 .leds polyline{fill:none;stroke:var(--led);stroke-width:2.5;filter:drop-shadow(0 0 6px #fff9)}
 h1{font:800 clamp(2.2rem,5.4vw,4rem)/1.2 Vazirmatn,"Playfair Display",serif;margin:0 0 1.2rem;max-width:14ch}
 .lead{max-width:44ch;font-size:1.15rem;color:var(--txt);margin:0 0 2rem}
+.side{justify-self:center;width:min(100%,330px)}
+.exp{display:block;margin:1.2rem 0 0;font-size:clamp(1.15rem,2.4vw,1.5rem);line-height:1.6;font-weight:800;text-align:center;color:#ff7ac2;background:linear-gradient(90deg,#ff5fb5,#7db4ff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 5px rgba(224,64,154,.9)) drop-shadow(0 0 14px rgba(74,143,232,.7))}
+.exp2{max-width:50ch;margin:0 0 1.8rem}
 .btn{display:inline-block;text-decoration:none;font-weight:700;padding:.8rem 1.8rem;border-radius:4px;margin-inline-end:.8rem;margin-bottom:.6rem;border:2px solid var(--pink)}
 .btn.f{background:var(--pink);color:#fff}.btn.f:hover{background:#c52f84}
 .btn.o{color:var(--led)}.btn.o:hover{background:rgba(224,64,154,.18)}
-.neon{width:min(100%,300px);justify-self:center;overflow:visible}
+.neon{display:block;width:min(100%,300px);margin:0 auto;overflow:visible}
 .neon .o1{stroke:var(--pink);filter:drop-shadow(0 0 7px var(--pink))}
 .neon .o2{stroke:#3fe0ff;filter:drop-shadow(0 0 7px #3fe0ff)}
 .neon text{fill:var(--pink);font:900 44px "Playfair Display",serif;filter:drop-shadow(0 0 6px var(--pink))}
@@ -84,7 +87,7 @@ h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.25 Vazirmatn,"Playfair Display",serif;mar
 .c a,.c span{font-size:1.2rem;font-weight:700;text-decoration:none;direction:ltr;unicode-bidi:isolate}
 .c .mp{display:block;margin-top:.6rem;font-size:.95rem;color:var(--blue)}
 footer{text-align:center;padding:2.2rem 1rem;color:var(--mute);font-size:.9rem;border-top:1px solid rgba(244,241,255,.12);background:rgba(10,10,14,.85)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.neon{width:190px;justify-self:start}.row{grid-template-columns:1fr}.ct{flex-direction:row;gap:1rem;flex-wrap:wrap}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.side{justify-self:start;width:min(100%,260px)}.neon{width:190px}.row{grid-template-columns:1fr}.ct{flex-direction:row;gap:1rem;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,250px));gap:1.3rem}
 .th{all:unset;cursor:zoom-in;display:block}
@@ -119,18 +122,19 @@ footer{text-align:center;padding:2.2rem 1rem;color:var(--mute);font-size:.9rem;b
  <section class="hero">
   <svg class="leds" viewBox="0 0 1200 520" preserveAspectRatio="none" aria-hidden="true"><polyline points="-20,60 520,150 1220,40"/><polyline points="300,-10 420,120 1220,250" opacity=".5"/></svg>
   <div>
-   <h1 data-fa="خانه‌ای را پیدا کنید که حس خانه بدهد." data-en="Find the place that feels like home.">خانه‌ای را پیدا کنید که حس خانه بدهد.</h1>
    <p class="lead" data-fa="HOMSA در خرید، فروش و اجاره ملک کنار شماست؛ با مشاوره روشن و قیمت‌های صادقانه." data-en="HOMSA helps you buy, sell and rent property, with clear advice and honest numbers.">HOMSA در خرید، فروش و اجاره ملک کنار شماست؛ با مشاوره روشن و قیمت‌های صادقانه.</p>
+   <p class="exp2" data-fa="از کیفیت ساخت و نقشه واحدها تا قیمت منصفانه و زندگی روزمره در محله، فاز 11 را به‌خوبی می‌شناسیم. چه بخواهید بخرید، بفروشید یا اجاره کنید، ارزیابی دقیق، مشاوره صادقانه و مسیری روان از اولین بازدید تا روز تحویل کلید در انتظار شماست." data-en="From building quality and floor plans to fair pricing and everyday life in the neighborhood, we know Phase 11 inside and out. Whether you are buying, selling or renting, you get accurate valuations, honest advice and a smooth process from your first visit to the day you receive your keys.">از کیفیت ساخت و نقشه واحدها تا قیمت منصفانه و زندگی روزمره در محله، فاز 11 را به‌خوبی می‌شناسیم. چه بخواهید بخرید، بفروشید یا اجاره کنید، ارزیابی دقیق، مشاوره صادقانه و مسیری روان از اولین بازدید تا روز تحویل کلید در انتظار شماست.</p>
    <a class="btn f" href="#contact" data-fa="تماس با ما" data-en="Contact us">تماس با ما</a>
    <a class="btn o" href="#about" data-fa="درباره ما" data-en="About us">درباره ما</a>
   </div>
-  <svg class="neon" viewBox="0 0 200 250" aria-hidden="true">
+  <div class="side"><svg class="neon" viewBox="0 0 200 250" aria-hidden="true">
    <path class="o2" d="M20 100 L100 30 L180 100 L180 150 L52 150"/>
    <path class="o1" d="M8 92 L100 12 L192 92 M24 84 L24 160 L176 160 L176 84"/>
    <text x="100" y="128" text-anchor="middle">H</text>
    <text class="t1" x="100" y="205" text-anchor="middle">HOMSA</text>
    <text class="t2" x="100" y="236" text-anchor="middle" data-fa="املاک" data-en="Real Estate">املاک</text>
   </svg>
+   <strong class="exp" data-fa="ما یگانه متخصصان آپارتمان‌های فاز 11 پردیس هستیم." data-en="We are the one and only experts in Phase 11 apartments in Pardis.">ما یگانه متخصصان آپارتمان‌های فاز 11 پردیس هستیم.</strong></div>
  </section>
 
  <section id="services">
